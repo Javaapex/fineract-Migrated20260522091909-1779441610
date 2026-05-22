@@ -1,0 +1,16 @@
+package org.apache.fineract.infrastructure.core.api;
+
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.DisplayName;
+import static org.junit.jupiter.api.Assertions.*;
+
+
+class JodaDateTimeAdapterTest {
+
+    @Test
+    @DisplayName("Test instantiation")
+    void testInstantiation() throws Exception {
+        JodaDateTimeAdapter obj = new JodaDateTimeAdapter();
+        assertNotNull(obj);
+    }
+}
